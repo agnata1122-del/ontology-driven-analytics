@@ -1,8 +1,8 @@
 # Synthetic Demo Design
 
-**Status: design only. Nothing described here has been implemented or measured yet.**
+**Status: implemented. See [RESULTS.md](RESULTS.md).** The pass criteria below are unchanged from the version published before the code was written.
 
-This document specifies a small, reproducible demonstration of the multidimensional exploratory analysis described in the [README](README.md). It fixes the data, the hidden patterns, and the pass criteria before any code is written, so that the results cannot be tuned to fit.
+This document specifies a small, reproducible demonstration of the multidimensional exploratory analysis described in the [README](README.md). It fixes the data, the hidden patterns, and the pass criteria before any code is written, so that the criteria cannot be adjusted to fit the results.
 
 ## 1. Question
 
@@ -96,7 +96,18 @@ These thresholds were chosen for this demonstration. If a criterion is missed, t
 
 There will be no user interface and no AI component. The first version demonstrates only the deterministic part of the architecture.
 
-## 8. Limits
+## 8. Implementation Notes
+
+These points were left open in the original design and were settled while writing the code.
+
+- Settings were chosen on seeds 90000-90099. The pass criteria were measured on seeds 1-100.
+- The first settings examined about half of the combinations and recovered about 92% of the exhaustive findings on those development seeds. The search was widened to meet the 95% criterion. It now examines about three quarters of the combinations, so the saving on this small problem is modest.
+- All one- and two-dimension combinations are examined. Independent sampling applies to three and four dimensions.
+- Situation C is a two-dimension pattern, so it is found because every pair is examined. This demo does not show recovery of a hidden three- or four-dimension pattern that has no trace at lower levels.
+- Two measures are tested: change in margin rate and growth in revenue.
+- Groups with fewer than 30 orders in either period are not tested.
+
+## 9. Limits
 
 - Planted patterns are cleaner than real ones. Success here shows that the method works as designed, not that it will perform equally well on real data.
 - The search space is small. Runtime at larger scale is not demonstrated.

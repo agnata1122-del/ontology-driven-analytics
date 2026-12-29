@@ -266,7 +266,19 @@ This repository presents a generalized architectural case study.
 
 It contains no proprietary implementation, company data, internal documentation, or production configuration.
 
-Generalized implementations and synthetic-data demonstrations may be developed independently in the future.
+### Synthetic demonstration
+
+A small demonstration of the exploration method, using generated data for a fictional retail company, is included.
+
+- [Design and pass criteria](DEMO_DESIGN.md)
+- [Results and limits](RESULTS.md)
+
+```
+pip install -r requirements.txt
+python explore.py 1
+python explore.py 1 --control
+python run_checks.py
+```
 
 ## 11. Author's Contribution
 
