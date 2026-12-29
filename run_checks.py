@@ -162,8 +162,10 @@ def main():
     out += [f"| {x * 100:.0f} points | {n} of 100 | {y * 100:.0f} points | {k} of 100 |"
             for x, n, y, k in weaker_signals(a, c)]
     out += ["", "## Coverage", "",
-            f"On average {np.mean(skipped):.0f} of {len(COMBOS)} combinations were skipped "
-            f"({np.mean(skipped) / len(COMBOS):.0%}).", "",
+            f"On average {np.mean(skipped):.0f} of {len(COMBOS)} combinations "
+            f"({np.mean(skipped) / len(COMBOS):.0%}) were skipped, meaning they were never considered as candidates.", "",
+            "This is not a saving in computation. The code calculates statistics for all combinations at once "
+            "and then selects which ones to consider. The figure describes the search scope only.", "",
             "## Environment", "",
             f"Python {platform.python_version()}, NumPy {np.__version__}, SciPy {scipy.__version__}, "
             f"Matplotlib {matplotlib.__version__}", "", "---", "", "Concept & Architecture by OHCSEOK · 2026", ""]

@@ -92,7 +92,10 @@ def excess_contribution(group, cells):
 
 
 def staged_search(tests, excess, rng):
-    """Indexes examined: all 1- and 2-dimension combinations, then guided expansion."""
+    """Indexes considered: all 1- and 2-dimension combinations, then guided expansion.
+
+    This narrows the search scope, not the computation: `tests` already covers every combination.
+    """
     examined = set(np.flatnonzero(LEVEL <= 2))
     for level in (3, 4):
         pool = np.flatnonzero(LEVEL == level)

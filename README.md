@@ -6,6 +6,35 @@ An analytical architecture designed to transform fragmented data, domain knowled
 
 The architecture integrates semantic modeling, deterministic computation, multidimensional exploration, AI-assisted analysis, and continuous knowledge feedback.
 
+## Demonstration at a Glance
+
+Total revenue grows while one combination of region, category, and channel quietly loses margin. The included demo finds it without being told where to look. All data is generated for a fictional retail company.
+
+![Total revenue rises while the margin rate of one combination falls](figure.png)
+
+| Check | Result |
+|---|---|
+| Three planted patterns found | each in 100 of 100 datasets |
+| False findings when nothing is planted | 1 of 100 datasets |
+
+Detection depends on the size of the change. The planted decline shown above is 12 points.
+
+| Planted margin decline | Found |
+|---|---|
+| 12 points | 100 of 100 |
+| 6 points | 82 of 100 |
+| 4 points | 37 of 100 |
+| 3 points | 15 of 100 |
+
+The demo covers only the exploration method, not the full architecture described below. See the [design and pass criteria](DEMO_DESIGN.md) and the [full results and limits](RESULTS.md).
+
+```
+pip install -r requirements.txt
+python explore.py 1
+python explore.py 1 --control
+python run_checks.py
+```
+
 ## Design Philosophy
 
 > Build knowledge from the bottom up.  
@@ -268,17 +297,7 @@ It contains no proprietary implementation, company data, internal documentation,
 
 ### Synthetic demonstration
 
-A small demonstration of the exploration method, using generated data for a fictional retail company, is included.
-
-- [Design and pass criteria](DEMO_DESIGN.md)
-- [Results and limits](RESULTS.md)
-
-```
-pip install -r requirements.txt
-python explore.py 1
-python explore.py 1 --control
-python run_checks.py
-```
+The exploration method is demonstrated with synthetic data. See [Demonstration at a Glance](#demonstration-at-a-glance).
 
 ## 11. Author's Contribution
 

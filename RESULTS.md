@@ -50,7 +50,9 @@ With smaller planted margin changes, detection falls. This table was added after
 
 ## Coverage
 
-On average 210 of 839 combinations were skipped (25%).
+On average 210 of 839 combinations (25%) were skipped, meaning they were never considered as candidates.
+
+This is not a saving in computation. The code calculates statistics for all combinations at once and then selects which ones to consider. The figure describes the search scope only.
 
 ## Environment
 

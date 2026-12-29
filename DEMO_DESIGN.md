@@ -101,7 +101,8 @@ There will be no user interface and no AI component. The first version demonstra
 These points were left open in the original design and were settled while writing the code.
 
 - Settings were chosen on seeds 90000-90099. The pass criteria were measured on seeds 1-100.
-- The first settings examined about half of the combinations and recovered about 92% of the exhaustive findings on those development seeds. The search was widened to meet the 95% criterion. It now examines about three quarters of the combinations, so the saving on this small problem is modest.
+- The first settings examined about half of the combinations and recovered about 92% of the exhaustive findings on those development seeds. The search was widened to meet the 95% criterion. It now considers about three quarters of the combinations as possible candidates.
+- The staged search narrows which combinations are considered. It does not reduce computation in this demo, because statistics for all 839 combinations are calculated at once before the selection.
 - All one- and two-dimension combinations are examined. Independent sampling applies to three and four dimensions.
 - Situation C is a two-dimension pattern, so it is found because every pair is examined. This demo does not show recovery of a hidden three- or four-dimension pattern that has no trace at lower levels.
 - Two measures are tested: change in margin rate and growth in revenue.
