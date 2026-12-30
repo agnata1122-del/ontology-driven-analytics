@@ -299,6 +299,20 @@ It contains no proprietary implementation, company data, internal documentation,
 
 The exploration method is demonstrated with synthetic data. See [Demonstration at a Glance](#demonstration-at-a-glance).
 
+## Beyond Analytics — Knowledge OS
+
+> Knowledge is accumulated from experience.  
+> Intelligence is amplified through structure.  
+> Thinking accelerates through feedback.
+
+Knowledge OS is a separate personal research project. It asks whether the principles behind this architecture, bottom-up knowledge, top-down decomposition, and feedback, also help in general knowledge work with AI.
+
+The three lines above are its design thesis, not a result. Early tests found no accuracy benefit from restructuring documents that were already well organized. Whether accumulated knowledge improves later work remains a hypothesis.
+
+The two projects share principles, not code, data, or evidence. The synthetic results in this repository say nothing about the performance of Knowledge OS.
+
+See [KNOWLEDGE_OS.md](KNOWLEDGE_OS.md) for the comparison, the current prototype, and the test results.
+
 ## 11. Author's Contribution
 
 My contribution focused on:
